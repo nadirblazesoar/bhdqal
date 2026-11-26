@@ -1,0 +1,3 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+sphinx-autodoc-typehints~=1.19.2
+websockets>=10.3,<17.0

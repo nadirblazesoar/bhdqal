@@ -1,0 +1,14 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+from massive import RESTClient
+
+# docs
+# https://massive.com/docs/options/get_v3_reference_conditions
+# https://massive-api-client.readthedocs.io/en/latest/Reference.html#list-conditions
+
+# client = RESTClient("XXXXXX") # hardcoded api_key is used
+client = RESTClient()  # MASSIVE_API_KEY environment variable is used
+
+conditions = []
+for c in client.list_conditions("options", limit=1000):
+    conditions.append(c)
+print(conditions)
